@@ -1,0 +1,75 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:32:45,657 [    INFO] Validating 14 files
+2026-12-13 02:32:57,943 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:32:58,778 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:32:58,803 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:32:59,371 [    INFO] [1/14] sub-009/sub-009_ses-20230311T120000_ophys.nwb: 2 issues
+2026-12-13 02:32:59,614 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:32:59,903 [    INFO] [2/14] sub-0010/sub-0010_ses-20230311T120000_ophys.nwb: 2 issues
+2026-12-13 02:32:59,911 [    INFO] [3/14] sub-006/sub-006_ses-20230306T110000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:00,545 [    INFO] [4/14] sub-003/sub-003_ses-20230311T120000_ophys.nwb: 2 issues
+2026-12-13 02:33:02,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:33:02,234 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:02,689 [    INFO] [5/14] sub-000/sub-000_ophys.nwb: 2 issues
+2026-12-13 02:33:02,711 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:33:02,725 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,128 [    INFO] [6/14] sub-000/sub-000_ses-20230311T080000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,204 [    INFO] [7/14] sub-005/sub-005_ses-20230311T120000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,227 [    INFO] [8/14] sub-001/sub-001_ses-20230311T120000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,316 [    INFO] [9/14] sub-001/sub-001_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,803 [    INFO] [10/14] sub-004/sub-004_ses-20230306T110000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:03,906 [    INFO] [11/14] sub-007/sub-007_ses-20230311T120000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:04,048 [    INFO] [12/14] sub-002/sub-002_ses-20230226T130000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:05,844 [    INFO] [13/14] sub-008/sub-008_ses-20230311T080000_ophys.nwb: 2 issues
+/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/pynwb/base.py:235: UserWarning: Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.
+  warn('Timeseries has a rate of 0.0 Hz, but the length of the data is greater than 1.')
+2026-12-13 02:33:06,597 [    INFO] [14/14] sub-0011/sub-0011_ses-20230226T130000_ophys.nwb: 2 issues
+2026-12-13 02:33:07,657 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 42
+By severity:
+  ERROR: 14
+  WARNING: 14
+  INFO: 14
+By validator:
+  nwbinspector: 28
+  dandi: 14
+By standard:
+  N/A: 28
+  DANDI-LAYOUT: 14
+2026-12-13 02:33:07,657 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.32.43Z-4197.log
+2026-12-13 02:33:08,427 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.33.08Z-9098.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
